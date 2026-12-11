@@ -1,0 +1,32 @@
+/* Fiche produit */
+.crumbs { padding-block: 1.4rem .4rem; font-size: .88rem; color: var(--muted); }
+.crumbs ol { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.crumbs li + li::before { content: "/"; margin-right: .4rem; opacity: .6; }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { color: var(--accent); text-decoration: underline; }
+.product-page { display: grid; gap: 2rem; padding-block: 1rem clamp(2.5rem, 7vw, 4.5rem); }
+@media (min-width: 61em) { .product-page { grid-template-columns: 1.05fr .95fr; gap: 4.5rem; align-items: start; } }
+.product-page__media { position: relative; aspect-ratio: 1; border-radius: var(--radius); overflow: hidden; background: var(--paper-3); }
+.product-page__media img { width: 100%; height: 100%; object-fit: cover; animation: pop-in .9s var(--ease) both; }
+@media (min-width: 61em) { .product-page__media { position: sticky; top: calc(var(--header-h) + 1.5rem); } }
+.product-page__meta { font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .6rem; }
+.product-page h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin-bottom: .8rem; }
+.product-page__price { margin-bottom: 1rem; }
+.product-page__price .price { font-size: 2.1rem; }
+.product-page__short { font-size: 1.15rem; color: var(--muted); margin-bottom: 1rem; }
+.product-page__desc { margin-bottom: 1.6rem; color: var(--text-soft); }
+.product-page__action { margin-bottom: 1rem; }
+.product-page__action .btn { min-width: 12rem; }
+.product-page__note { padding: .9rem 1rem; border-left: 3px solid var(--accent); background: var(--paper-2); font-size: .95rem; margin-bottom: 1rem; }
+.product-page__note a { color: var(--accent); font-weight: 700; }
+.specs { margin: 1.6rem 0; border-top: 1px solid var(--line); }
+.specs div { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--line); }
+.specs dt { color: var(--muted); }
+.specs dd { font-weight: 600; text-align: right; }
+.info-block { border-bottom: 1px solid var(--line); }
+.info-block summary { list-style: none; cursor: pointer; padding: 1rem 2rem 1rem 0; font-family: var(--font-title); font-size: 1.35rem; font-weight: 600; position: relative; }
+.info-block summary::-webkit-details-marker { display: none; }
+.info-block summary::after { content: "+"; position: absolute; right: .2rem; top: 50%; transform: translateY(-50%); font-family: var(--font-text); font-weight: 300; font-size: 1.5rem; transition: transform .3s; }
+.info-block[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.info-block p { padding-bottom: 1.1rem; color: var(--muted); }
+.similar { padding-bottom: clamp(3rem, 8vw, 5rem); }

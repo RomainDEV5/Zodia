@@ -1,0 +1,28 @@
+/* Contact */
+.contact { display: grid; gap: 3rem; padding-block: clamp(2rem, 6vw, 4rem); }
+@media (min-width: 61em) { .contact { grid-template-columns: .85fr 1.15fr; gap: 5rem; } }
+.contact__info h2, .contact__form h2 { font-size: 2rem; margin-bottom: 1.4rem; }
+.contact__item { padding-block: 1rem; border-top: 1px solid var(--line); }
+.contact__item h3 { font-family: var(--font-text); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .3rem; }
+.contact__item p { overflow-wrap: anywhere; }
+.contact__item small { color: var(--muted); display: block; }
+.contact__form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.4rem, 5vw, 2.4rem); }
+.faq { max-width: 48rem; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; cursor: pointer; padding: 1.2rem 2.5rem 1.2rem 0; font-family: var(--font-title); font-size: 1.4rem; font-weight: 600; position: relative; min-height: 3rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: .3rem; top: 50%; transform: translateY(-50%); font-size: 1.6rem; font-family: var(--font-text); font-weight: 300; transition: transform .3s; }
+.faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq details p { padding-bottom: 1.3rem; color: var(--muted); max-width: 40rem; }
+.done { margin-top: 1rem; padding: 1rem; background: var(--ok-bg); border-radius: var(--radius); color: var(--ok); font-weight: 600; }
+
+.custom-intro { max-width: 40rem; margin-bottom: 2rem; color: var(--muted); }
+.custom-steps { list-style: none; padding: 0; display: grid; gap: 1rem; margin-bottom: 2.5rem; counter-reset: s; }
+@media (min-width: 40em) { .custom-steps { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; } }
+.custom-steps li { counter-increment: s; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); }
+.custom-steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: .85rem; margin-bottom: .5rem; }
+.custom-steps h3 { font-size: 1.3rem; margin-bottom: .2rem; }
+.custom-steps p { font-size: .93rem; color: var(--muted); }
+.contact__form--wide { max-width: 46rem; margin-inline: auto; }
+.check-line { display: flex; gap: .7rem; align-items: flex-start; margin-bottom: 1.2rem; font-size: .9rem; color: var(--muted); cursor: pointer; }
+.check-line input { width: 1.2rem; height: 1.2rem; margin-top: .2rem; accent-color: var(--accent); flex: none; }

@@ -1,0 +1,24 @@
+/* Mon compte */
+.auth { display: grid; place-items: start center; padding-block: clamp(2rem, 6vw, 4rem); }
+.auth__box { width: 100%; max-width: 28rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.4rem, 5vw, 2.4rem); }
+.auth__box h2 { font-size: 2rem; margin-bottom: 1.4rem; }
+.auth__switch { margin-top: 1.2rem; font-size: .95rem; color: var(--muted); text-align: center; }
+.auth__switch a { color: var(--accent); font-weight: 700; }
+.demo-note { margin-top: 1rem; font-size: .82rem; color: var(--muted); text-align: center; }
+.dash { display: grid; gap: 1.5rem; padding-block: 2rem clamp(3rem, 8vw, 5rem); }
+@media (min-width: 61em) { .dash { grid-template-columns: 16rem 1fr; gap: 3rem; align-items: start; } }
+.dash__side { background: var(--paper-2); border-radius: var(--radius); padding: 1.3rem; }
+.dash__who { padding-bottom: 1rem; margin-bottom: .8rem; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.dash__who strong { font-family: var(--font-title); font-size: 1.4rem; display: block; line-height: 1.2; text-transform: capitalize; }
+.dash__who span { font-size: .88rem; color: var(--muted); }
+.tabs { display: flex; flex-wrap: wrap; gap: .4rem; }
+@media (min-width: 61em) { .tabs { flex-direction: column; } }
+.tab { min-height: 2.75rem; padding: .5rem 1rem; border: 0; background: none; border-radius: var(--radius); text-align: left; cursor: pointer; font-weight: 600; }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+.tab:not([aria-selected="true"]):hover { background: var(--paper-3); }
+.tab--out { color: var(--accent); }
+.panel h2 { font-size: 2rem; margin-bottom: 1.2rem; }
+.panel .empty-line { padding: 2rem; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--muted); text-align: center; }
+.info-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+.info-row dt { color: var(--muted); }
+.info-row dd { font-weight: 600; overflow-wrap: anywhere; }

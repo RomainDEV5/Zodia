@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Guide d’utilisation — L’Atelier Zodia</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.6 "Nunito Sans","DM Sans",Arial,sans-serif;background:#f6f1e9;color:#1d1814}
+header.top{background:#2c211a;color:#f6f1e9;padding:22px 20px}header.top .in,main{max-width:920px;margin:auto}header.top h1{margin:0;font:600 30px/1.1 "Cormorant Garamond",Georgia,serif}header.top p{margin:4px 0 0;color:#cfc4b4}
+main{padding:24px 20px 60px}h2{font:600 30px/1.15 "Cormorant Garamond",Georgia,serif;margin:36px 0 10px}h3{font:600 21px/1.2 "Cormorant Garamond",Georgia,serif;margin:22px 0 6px}
+a{color:#8a4527}code,pre{font-family:Consolas,Menlo,monospace;font-size:14px}code{background:#ece3d4;padding:1px 6px;border-radius:4px}
+pre{background:#1d1814;color:#f6f1e9;padding:14px;border-radius:8px;overflow:auto;white-space:pre-wrap}
+.card{background:#fff;border:1px solid #d8ccb9;border-radius:10px;padding:16px 18px;margin:12px 0}.note{border-left:4px solid #8a4527;background:#f0e6d6;padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.warn{border-left-color:#b3402a;background:#f6e1db}button,.btn{font:inherit;font-weight:700;padding:9px 18px;border:0;border-radius:99px;background:#1d1814;color:#fff;cursor:pointer}button.alt{background:#fff;color:#1d1814;border:1.5px solid #1d1814}
+label{display:grid;gap:3px;font-size:13px;font-weight:700}input,select,textarea{font:inherit;padding:9px 10px;border:1.5px solid #cfc4b2;border-radius:6px;background:#fff;width:100%}textarea{min-height:90px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.g2{grid-template-columns:1fr}}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.tabs button{background:#fff;color:#1d1814;border:1.5px solid #cfc4b2}.tabs button[aria-selected=true]{background:#1d1814;color:#fff;border-color:#1d1814}
+nav.toc{background:#fff;border:1px solid #d8ccb9;border-radius:10px;padding:12px 18px}nav.toc a{display:inline-block;margin:3px 12px 3px 0}ol li,ul li{margin:4px 0}.tpl{position:relative}.tpl button{position:absolute;top:10px;right:10px;padding:6px 14px;font-size:13px}.ok{color:#2f5a3b;font-weight:700}
+@media print{header.top{background:#fff;color:#000}button,nav.toc{display:none}}
+</style></head><body>
+<header class="top"><div class="in"><h1>Guide d’utilisation</h1><p>Tout pour faire vivre votre site, sans connaître le code</p></div></header><main>
+<nav class="toc"><b>Sommaire :</b>
+<a href="#dossiers">Les dossiers</a><a href="#voir">Voir le site</a><a href="#modifier">Modifier un texte ou un prix</a><a href="#produit">Ajouter un produit</a><a href="#photos">Les photos</a><a href="#statuts">Statuts et mode vitrine</a><a href="#horaires">Horaires et vacances</a><a href="#vie">Événements, ateliers, journal, avis</a><a href="#commandes">Recevoir les commandes</a><a href="#paiement">Le paiement en ligne</a><a href="#stats">Statistiques</a><a href="#polices">Polices en local</a><a href="#pas">Ce que le site ne fait pas</a></nav>
+
+<h2 id="dossiers">1. Les dossiers</h2>
+<div class="card"><ul>
+<li><b>site/</b> : le site complet. C’est <b>ce dossier</b> que vous mettez en ligne.</li>
+<li><b>gestion/</b> : vos outils (ce guide, l’assistant d’ajout, les modèles d’e-mails, la check-list, la charte et les supports imprimables). <b>Ne le mettez pas en ligne.</b></li></ul></div>
+<p>Dans <code>site/</code> : <code>js/data.js</code> contient presque tout ce que vous modifierez (produits, bois, avis, événements, réglages). <code>js/horaires.js</code> contient vos horaires. <code>js/journal-data.js</code> contient les articles. Les pages <code>.html</code> et le dossier <code>en/</code> (version anglaise) se modifient plus rarement.</p>
+
+<h2 id="voir">2. Voir le site sur votre ordinateur</h2>
+<p>Ouvrez le dossier <code>site</code> et double-cliquez sur <code>index.html</code> : le site s’ouvre dans votre navigateur. Après chaque modification d’un fichier, enregistrez-le puis rechargez la page (touche F5, ou Ctrl+F5 si rien ne change).</p>
+<div class="note">Pour modifier un fichier, utilisez un éditeur simple : <b>Bloc-notes</b> (Windows), <b>TextEdit en mode « texte brut »</b> (Mac) ou, mieux, le gratuit <b>Visual Studio Code</b>. N’utilisez pas Word. Enregistrez toujours en <b>UTF-8</b> pour garder les accents. Faites une copie du dossier avant de commencer.</div>
+
+<h2 id="modifier">3. Modifier un texte, un prix, un nom</h2>
+<ol><li>Ouvrez <code>js/data.js</code>.</li><li>Cherchez le produit (Ctrl+F, tapez son nom).</li><li>Changez la valeur entre guillemets, par exemple <code>price: 89</code> devient <code>price: 95</code>.</li><li>Enregistrez, rechargez le site.</li></ol>
+<div class="note warn"><b>Attention :</b> gardez les guillemets <code>'…'</code> et les virgules en fin de ligne. Pour écrire une apostrophe dans un texte, utilisez l’apostrophe typographique ’ (comme dans « l’atelier ») : l’apostrophe droite ' casserait le fichier. Si le site s’affiche vide après une modification, c’est presque toujours une virgule ou un guillemet oublié : annulez (Ctrl+Z) et recommencez.</div>
+<p>Les textes des pages (accueil, à propos…) sont dans les fichiers <code>.html</code>, à modifier de la même façon. Pensez à faire la même modification dans <code>en/</code> pour la version anglaise.</p>
+
+<h2 id="produit">4. Ajouter un produit</h2>
+<ol><li>Ouvrez <b>gestion/assistant-ajout.html</b> dans votre navigateur, onglet « Produit ».</li><li>Remplissez le formulaire, cliquez « Créer le code » puis « Copier ».</li><li>Collez le bloc dans <code>js/data.js</code>, dans la liste <code>ZODIA.PRODUCTS</code>, avant le <code>];</code> final, avec une virgule après le bloc précédent.</li><li>Déposez la photo dans <code>site/images/products/</code>.</li></ol>
+<p>L’assistant crée aussi le code pour une <b>fermeture</b>, un <b>événement</b>, un <b>atelier</b>, un <b>avis</b> et un <b>article</b>.</p>
+<h3>Options d’un produit</h3>
+<ul><li><code>images: ['a.jpg','b.jpg']</code> : plusieurs photos (la fiche affiche des vignettes).</li><li><code>family: 'stylo'</code> : relie des pièces identiques en différents bois (pastilles de couleur sur la fiche).</li><li><code>engraving: { price: 10, max: 20 }</code> : propose une gravure payante (supplément et nombre de caractères).</li><li><code>payUrl: 'https://…'</code> : ajoute un bouton « Payer en ligne » (voir plus bas).</li></ul>
+
+<h2 id="photos">5. Les photos</h2>
+<ul><li>Format <b>carré</b>, idéalement 1200 × 1200 px, <b>jpg ou webp</b>, moins de 300 Ko chacune.</li><li>Pour réduire le poids : <b>squoosh.app</b> (gratuit, dans le navigateur), choisissez « WebP », qualité 75–80.</li><li>Fond simple, lumière douce de côté, la pièce bien centrée. Même cadrage pour toutes, c’est ce qui rend une boutique professionnelle.</li><li><b>Ne mettez jamais l’original</b> : une version réduite et un petit filigrane protègent mieux vos créations.</li><li>Nommez les fichiers sans accent ni espace : <code>stylo-noyer-1.jpg</code>.</li><li>Photos de la galerie : dans <code>images/galerie/</code>, puis listées dans <code>ZODIA.GALERIE</code> (<code>js/data.js</code>). Pour une vidéo : ajoutez <code>video: 'images/galerie/x.mp4'</code>.</li></ul>
+
+<h2 id="statuts">6. Statuts et mode vitrine</h2>
+<p>Chaque produit a un <code>status</code> :</p>
+<ul><li><code>'disponible'</code> : en vente.</li><li><code>'unique'</code> : en vente, avec l’étiquette « Pièce unique ».</li><li><code>'vendu'</code> : étiquette « Vendu », non achetable.</li><li><code>'bientot'</code> : étiquette « Bientôt », avec « Me prévenir ». <b>À utiliser tant que la pièce n’existe pas vraiment.</b></li></ul>
+<p>Dans <code>js/data.js</code>, <code>CONFIG.mode</code> :</p>
+<ul><li><code>'commande'</code> : panier et demande de commande.</li><li><code>'vitrine'</code> : pas de panier, chaque pièce a un bouton « Me contacter ». <b>À utiliser tant que votre entreprise n’est pas ouverte.</b> Vous pouvez aussi masquer les prix avec <code>showPrices: false</code>.</li></ul>
+
+<h2 id="horaires">7. Horaires et vacances</h2>
+<p>Ouvrez <code>js/horaires.js</code>. En haut, vos horaires habituels (<code>HORAIRES</code>) et la liste <code>FERMETURES</code> : une ligne par période (début, fin incluse, motif). Utilisez l’assistant, onglet « Fermeture ». Le bloc du pied de page affiche automatiquement « ouvert maintenant », « fermé, prochaine ouverture… », etc. Les dates passées disparaissent seules.</p>
+
+<h2 id="vie">8. Événements, ateliers, journal, avis</h2>
+<ul><li><b>Marchés et événements</b> : <code>ZODIA.EVENEMENTS</code> dans <code>js/data.js</code>. Un bandeau « Prochain rendez-vous » apparaît en haut de l’accueil dès qu’il y en a un.</li><li><b>Ateliers d’initiation</b> : <code>ZODIA.ATELIERS</code>. Mettez <code>places: 0</code> quand une session est complète.</li><li><b>Journal</b> : <code>js/journal-data.js</code>. Trois articles de départ sont fournis, à relire et à adapter. Les articles aident à être trouvé sur Google.</li><li><b>Avis</b> : les clients remplissent la page « Laisser un avis » et vous recevez un e-mail. Si la personne est d’accord, ajoutez son avis dans <code>ZODIA.AVIS</code> (avec <code>rating</code> de 1 à 5 pour afficher des étoiles).</li><li><b>Réseaux sociaux</b> : renseignez <code>CONFIG.social</code> pour faire apparaître les icônes dans le pied de page.</li></ul>
+
+<h2 id="commandes">9. Recevoir les commandes et les messages</h2>
+<p>Sans réglage, un formulaire ouvre le logiciel de messagerie du visiteur avec le message prêt. C’est simple mais dépend de son appareil. <b>Mieux : recevoir les messages directement.</b></p>
+<ol><li>Créez un compte gratuit sur <b>formspree.io</b> et un formulaire : vous obtenez une adresse du type <code>https://formspree.io/f/abcdwxyz</code>.</li><li>Dans les fichiers <code>.html</code> (et <code>en/</code>), repérez <code>data-endpoint=""</code> sur chaque formulaire et collez l’adresse entre les guillemets. La commande du panier (<code>#orderForm</code> dans <code>panier.html</code>) vide alors le panier du client après l’envoi.</li><li>Testez en envoyant un message. Mentionnez Formspree dans la politique de confidentialité.</li></ol>
+<p>Ensuite, vos <b>modèles d’e-mails</b> (<b>gestion/modeles-emails.html</b>) servent à répondre : confirmation, devis, expédition, demande d’avis…</p>
+
+<h2 id="paiement">10. Le paiement en ligne</h2>
+<p>Il n’est pas branché, volontairement : il faut d’abord l’entreprise et un compte professionnel. Quand ce sera le cas, le plus simple est un <b>lien de paiement</b> (Stripe « Payment Links », PayPal, SumUp…) :</p>
+<ol><li>Créez un lien de paiement pour une pièce (nom, prix) dans votre compte.</li><li>Collez-le dans le produit : <code>payUrl: 'https://buy.stripe.com/…'</code>.</li><li>La fiche affiche un bouton « Payer en ligne » à côté de « Ajouter ». Les pièces uniques : désactivez le lien (ou passez la pièce en <code>'vendu'</code>) après la vente.</li></ol>
+<div class="note">Un panier avec plusieurs pièces et un paiement automatique demande un vrai service de boutique en ligne (ou un développeur). Pour une boutique artisanale à pièces uniques, la commande sur demande + lien de paiement est souvent plus sûre.</div>
+
+<h2 id="stats">11. Statistiques de visites (facultatif)</h2>
+<p>Pour savoir combien de personnes visitent le site sans cookies ni bandeau : créez un compte <b>Plausible</b> (payant, léger) ou équivalent, puis mettez votre nom de domaine dans <code>CONFIG.analytics.plausibleDomain</code> de <code>js/data.js</code>. Citez-le dans la politique de confidentialité. Laissez vide pour ne rien suivre.</p>
+
+<h2 id="polices">12. Polices hébergées chez vous (facultatif)</h2>
+<p>Par défaut, les polices (Cormorant Garamond et Nunito Sans) viennent de Google Fonts, ce qui transmet l’adresse IP des visiteurs à Google. C’est très courant, mais certains préfèrent l’éviter. Pour les héberger vous-même : sur <b>gwfh.mranftl.com</b> (« google-webfonts-helper »), téléchargez ces deux polices en <b>woff2</b>, déposez-les dans un dossier <code>site/fonts/</code>, puis demandez-moi de basculer les pages (une modification de quelques minutes).</p>
+
+<h2 id="pas">13. Ce que le site ne fait pas (encore)</h2>
+<ul><li>Il ne <b>gère pas le stock</b> : changez le statut à la main quand une pièce est vendue.</li><li>Il n’<b>encaisse pas</b> tout seul et n’envoie pas d’e-mails automatiques de confirmation.</li><li>L’<b>espace client</b> est une démonstration : aucun mot de passe n’est vérifié. Vous pouvez le laisser, ou le retirer du menu avant publication si cela vous gêne.</li><li>Il ne calcule pas les frais de port par pays : un forfait unique est affiché, et vous confirmez le montant par e-mail.</li></ul>
+<div class="note"><b>Une question ou une modification ?</b> Renvoyez-moi le dossier <code>site</code> avec ce que vous voulez changer.</div></main><script></script></body></html>
