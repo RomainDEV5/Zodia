@@ -1,0 +1,16 @@
+SUPPORTS DE MARQUE — L'Atelier Zodia
+
+logo-atelier-zodia.svg / -clair.svg ... logo vectoriel (agrandissable sans perte, pour l'impression)
+logo-atelier-zodia.png / -clair.png .... logo en PNG transparent (écran)
+symbole-zodia.png / -clair.png ......... symbole seul
+carte-de-visite.html ................... modifiable (e-mail, téléphone, adresse) puis imprimer en PDF
+carte-de-visite.pdf .................... version prête à envoyer à un imprimeur (91 x 61 mm, fond perdu 3 mm)
+autocollants-A4.pdf .................... planche de 20 autocollants ronds (papier autocollant A4)
+carte-remerciement-A6.pdf .............. 4 cartes A6 par feuille A4, à glisser dans les colis
+reseaux-sociaux/ ....................... photo de profil, modèles de publication, stories, couvertures
+charte-graphique.html .................. couleurs, polices, règles d'usage
+qr-code-site.png ....................... QR code vers https://www.atelier-zodia.fr (à régénérer avec votre vrai domaine)
+
+IMPORTANT : l'adresse, le téléphone et l'e-mail imprimés sur ces supports sont des exemples,
+et le QR code pointe vers le domaine d'exemple. Remplacez-les (et demandez le QR code
+régénéré) AVANT d'imprimer quoi que ce soit.

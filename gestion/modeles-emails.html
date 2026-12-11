@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Modèles d’e-mails — L’Atelier Zodia</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.6 "Nunito Sans","DM Sans",Arial,sans-serif;background:#f6f1e9;color:#1d1814}
+header.top{background:#2c211a;color:#f6f1e9;padding:22px 20px}header.top .in,main{max-width:920px;margin:auto}header.top h1{margin:0;font:600 30px/1.1 "Cormorant Garamond",Georgia,serif}header.top p{margin:4px 0 0;color:#cfc4b4}
+main{padding:24px 20px 60px}h2{font:600 30px/1.15 "Cormorant Garamond",Georgia,serif;margin:36px 0 10px}h3{font:600 21px/1.2 "Cormorant Garamond",Georgia,serif;margin:22px 0 6px}
+a{color:#8a4527}code,pre{font-family:Consolas,Menlo,monospace;font-size:14px}code{background:#ece3d4;padding:1px 6px;border-radius:4px}
+pre{background:#1d1814;color:#f6f1e9;padding:14px;border-radius:8px;overflow:auto;white-space:pre-wrap}
+.card{background:#fff;border:1px solid #d8ccb9;border-radius:10px;padding:16px 18px;margin:12px 0}.note{border-left:4px solid #8a4527;background:#f0e6d6;padding:10px 14px;border-radius:0 8px 8px 0;margin:14px 0}
+.warn{border-left-color:#b3402a;background:#f6e1db}button,.btn{font:inherit;font-weight:700;padding:9px 18px;border:0;border-radius:99px;background:#1d1814;color:#fff;cursor:pointer}button.alt{background:#fff;color:#1d1814;border:1.5px solid #1d1814}
+label{display:grid;gap:3px;font-size:13px;font-weight:700}input,select,textarea{font:inherit;padding:9px 10px;border:1.5px solid #cfc4b2;border-radius:6px;background:#fff;width:100%}textarea{min-height:90px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.g2{grid-template-columns:1fr}}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.tabs button{background:#fff;color:#1d1814;border:1.5px solid #cfc4b2}.tabs button[aria-selected=true]{background:#1d1814;color:#fff;border-color:#1d1814}
+nav.toc{background:#fff;border:1px solid #d8ccb9;border-radius:10px;padding:12px 18px}nav.toc a{display:inline-block;margin:3px 12px 3px 0}ol li,ul li{margin:4px 0}.tpl{position:relative}.tpl button{position:absolute;top:10px;right:10px;padding:6px 14px;font-size:13px}.ok{color:#2f5a3b;font-weight:700}
+@media print{header.top{background:#fff;color:#000}button,nav.toc{display:none}}
+</style></head><body>
+<header class="top"><div class="in"><h1>Modèles d’e-mails</h1><p>À copier-coller : remplacez les [crochets] par vos informations</p></div></header><main><div class="note">Ces modèles sont des bases : adaptez le ton à votre façon de parler. Les montants, délais et le lien du site sont à vérifier avant l’envoi.</div><h3>Accusé de réception d’une demande de commande</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Merci pour votre demande de commande !</span></p><pre class="b">Bonjour [Prénom],
+
+Merci pour votre demande de commande à L’Atelier Zodia. Je l’ai bien reçue : [liste des pièces].
+
+Je vérifie la disponibilité des pièces et je reviens vers vous sous 24 h avec le total, frais de port compris, et les modalités de règlement.
+
+À très vite,
+[Votre prénom]
+L’Atelier Zodia</pre></div><h3>Confirmation de disponibilité, total et paiement</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Votre commande : disponibilité et règlement</span></p><pre class="b">Bonjour [Prénom],
+
+Bonne nouvelle : tout est disponible.
+Récapitulatif :
+- [pièce 1] : [prix] €
+- [pièce 2] : [prix] €
+Frais de port : [montant] €
+Total : [total] €
+
+Pour valider votre commande, vous pouvez régler par :
+- virement : [IBAN / titulaire]
+- ou lien de paiement sécurisé : [lien]
+
+Dès réception du règlement, je prépare votre colis et je vous préviens de l’expédition. Les pièces restent réservées [7] jours.
+
+Belle journée,
+[Votre prénom]</pre></div><h3>Paiement reçu / préparation du colis</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Paiement bien reçu, je prépare votre colis</span></p><pre class="b">Bonjour [Prénom],
+
+J’ai bien reçu votre règlement de [total] €, merci !
+Je prépare votre colis avec soin : expédition prévue d’ici [3 jours ouvrés]. Je vous envoie le numéro de suivi dès le départ.
+
+[Votre prénom]</pre></div><h3>Expédition avec numéro de suivi</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Votre colis est en route</span></p><pre class="b">Bonjour [Prénom],
+
+Votre colis est parti aujourd’hui avec [transporteur].
+Numéro de suivi : [numéro] — [lien de suivi]
+Livraison estimée : [date].
+
+Dans le colis, une petite carte vous explique comment entretenir votre pièce. Dites-moi quand elle est bien arrivée !
+
+[Votre prénom]</pre></div><h3>Demande d’avis (une dizaine de jours après la livraison)</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Votre pièce vous plaît ?</span></p><pre class="b">Bonjour [Prénom],
+
+J’espère que [nom de la pièce] est bien arrivée et qu’elle vous plaît.
+Si vous avez deux minutes, votre avis m’aiderait beaucoup, et aiderait d’autres personnes à choisir : https://www.atelier-zodia.fr/avis.html
+
+Merci de tout cœur,
+[Votre prénom]</pre></div><h3>Devis pour une pièce sur mesure</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Votre pièce sur mesure : proposition</span></p><pre class="b">Bonjour [Prénom],
+
+Merci pour votre projet. Voici ma proposition :
+- Pièce : [description]
+- Bois : [essence]
+- Dimensions : [dimensions]
+- Gravure / finition : [détails]
+- Prix : [prix] € (frais de port en plus : [montant] €)
+- Délai de fabrication : [2 à 4 semaines] après validation
+
+Si cela vous convient, répondez-moi simplement « OK » et je vous envoie les modalités de règlement. Je vous enverrai des photos avant l’expédition.
+
+[Votre prénom]</pre></div><h3>Relance d’un devis resté sans réponse</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Votre projet de pièce sur mesure</span></p><pre class="b">Bonjour [Prénom],
+
+Je me permets de revenir vers vous au sujet de la pièce sur mesure dont nous avions parlé. Souhaitez-vous que je la fabrique, ou que j’adapte la proposition (bois, taille, budget) ?
+Je reste disponible pour en discuter.
+
+[Votre prénom]</pre></div><h3>Pièce déjà vendue</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">À propos de [nom de la pièce]</span></p><pre class="b">Bonjour [Prénom],
+
+Merci pour votre intérêt : cette pièce unique a malheureusement déjà trouvé preneur.
+Je peux en tourner une dans le même esprit, avec un autre morceau de bois. Si cela vous tente, dites-moi vos envies (bois, taille, budget) et je vous fais une proposition.
+
+[Votre prénom]</pre></div><h3>Pièce « bientôt disponible » : vous serez prévenu(e)</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Je vous préviens dès qu’elle arrive</span></p><pre class="b">Bonjour [Prénom],
+
+Merci pour votre message. [nom de la pièce] n’est pas encore disponible. Je note votre demande et je vous écris dès qu’elle est prête.
+
+[Votre prénom]</pre></div><h3>Envoi d’un bon cadeau</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Votre bon cadeau L’Atelier Zodia</span></p><pre class="b">Bonjour [Prénom],
+
+Voici le bon cadeau commandé pour [nom du destinataire] : [montant] €.
+Code du bon : [code]. Valable jusqu’au [date]. Il s’utilise sur toute la boutique et pour une pièce sur mesure, en le mentionnant à la commande.
+Message : « [petit mot] »
+
+Belle fête !
+[Votre prénom]</pre></div><h3>Confirmation d’inscription à un atelier</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Inscription confirmée : [titre de l’atelier]</span></p><pre class="b">Bonjour [Prénom],
+
+Votre inscription est confirmée pour l’atelier « [titre] » le [date], de [heure] à [heure], à [lieu]. Nombre de personnes : [n].
+Règlement : [prix] € par personne, à régler par [mode].
+À prévoir : [tenue, chaussures fermées, cheveux attachés…].
+
+À bientôt à l’atelier,
+[Votre prénom]</pre></div><h3>English — order confirmation</h3><div class="card tpl"><button onclick="cp(this)">Copier</button><p><b>Objet :</b> <span class="o">Your order: availability and payment</span></p><pre class="b">Hello [First name],
+
+Good news: everything is available.
+- [piece 1]: €[price]
+- [piece 2]: €[price]
+Shipping: €[amount]
+Total: €[total]
+
+You can pay by bank transfer ([IBAN]) or by secure payment link ([link]). Your pieces stay reserved for [7] days. I will prepare your parcel as soon as I receive the payment.
+
+Kind regards,
+[Your name]
+L’Atelier Zodia</pre></div></main><script>function cp(b){var c=b.parentNode;var t='Objet : '+c.querySelector('.o').textContent+'\n\n'+c.querySelector('.b').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copié ✓'}).catch(function(){var r=document.createRange();r.selectNodeContents(c.querySelector('.b'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Ctrl+C'});setTimeout(function(){b.textContent='Copier'},2500)}</script></body></html>
